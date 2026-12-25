@@ -1,4 +1,4 @@
-import { logger } from '@dephub/logger';
+/* eslint-disable no-console */
 
 import { prompt } from './prompt.ts';
 
@@ -86,7 +86,7 @@ export const ask = async (
       );
     }
 
-    logger.log(
+    console.log(
       typeof validationResult === 'string'
         ? validationResult
         : 'Invalid input. Please try again.',

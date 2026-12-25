@@ -1,7 +1,7 @@
 {
   "name": "@dephub/ask",
   "type": "module",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Interactive command-line prompts with validation and TypeScript support",
   "types": "./dist/index.d.ts",
   "main": "./dist/index.js",
@@ -17,8 +17,7 @@
     "clean": "rm -rf dist",
     "prepack": "pnpm check && pnpm build",
     "pack": "pnpm pack",
-    "build": "vite build",
-    "dev": "vite build -w --mode development"
+    "build": "tsb build --noNoEmit"
   },
   "keywords": [
     "ask",
@@ -50,19 +49,13 @@
   "bugs": {
     "url": "https://github.com/dephub-js/ask/issues"
   },
-  "dependencies": {
-    "@dephub/logger": "^1.3.0"
-  },
   "devDependencies": {
-    "@dephub/eslint-ts": "^1.0.6",
-    "@dephub/glob": "^1.0.3",
-    "@dephub/path": "^2.0.1",
-    "@types/node": "^26.6.9",
-    "eslint": "^10.15.0",
-    "prettier": "^3.10.1",
-    "typescript": "^6.0.3",
-    "vite": "^8.3.8",
-    "vite-plugin-dts": "^5.1.2"
+    "@dephub/eslint-ts": "^1.0.8",
+    "@dephub/tsb": "^1.0.1",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
+    "typescript": "6.0.3"
   },
   "publishConfig": {
     "access": "public"
