@@ -7,7 +7,6 @@
   "main": "./dist/index.js",
   "scripts": {
     "prepublishOnly": "pnpm check && pnpm test && pnpm build",
-    "release": "pnpm publish",
     "docs": "lineo md 'src/**/*.ts' --outFile code.md --outDir temp",
     "test": "node --test",
     "check": "pnpm fmt && pnpm lint && pnpm check-types",
